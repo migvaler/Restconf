@@ -1,9 +1,13 @@
 import json
 import requests
 import urllib3
+import os
+from dotenv import load_dotenv
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
-username = "miguel"
-password = "cisco"
+load_dotenv()
+
+username = os.getenv("RESTCONF_USERNAME")
+password = os.getenv("RESTCONF_PASSWORD")
 headers = {
     "Content-Type": "application/yang-data+json",
     "Accept": "application/yang-data+json"
@@ -63,19 +67,22 @@ def configure_devices_interfaces(host, payload):
     url = f"https://{host}/restconf/data/Cisco-IOS-XE-native:native/interface/GigabitEthernet"
     try: 
         response = requests.patch(url=url,auth=(username,password),headers=headers,data=json.dumps(payload),verify=False)
+        response.raise_for_status()
         if response.status_code == 204:
             print(f"Device '{device.get("name")}' was configured successfully")
+        #else:
+            #print(response.status_code)
     except requests.RequestException as exc:
-        print(f"[{device['name']}] Connection error ({device['host']}): {exc}")
-        print(f"[{device['name']}] HTTP {response.status_code}")
-        if response.text:
-            print(response.text)
-
-
+        print(f"{device['name']} Connection error ({device['host']}): {exc}")
+        print(f"{device['name']} HTTP {response.status_code}")
+        if response.status_code == 401:
+            print (f"Error {response.status_code} connecting to {device.get("name")}. Please check username or password")
+        elif response.status_code == 400:
+            print(f"Error {response.status_code} connecting to {device.get("name")}. Please check your payload")
+        elif response.status_code == 404:
+            print(f"Error {response.status_code} connecting to {device.get("name")}. Resource not found. Please check URL")    
+        else:
+            print(f"Error {response.status_code} connecting to {device.get("name")}. Something went wrong")    
 for device in devices:
     payload = (create_payload(device.get("interfaces")))
-    configure_devices_interfaces(device.get("host"), payload)
-
-#for device in devices:
-#    print(create_payload(device.get("interfaces")))
-#print(test.get("cd"))
+    response = configure_devices_interfaces(device.get("host"), payload)

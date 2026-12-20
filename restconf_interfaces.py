@@ -70,11 +70,10 @@ def configure_devices_interfaces(host, payload):
         response.raise_for_status()
         if response.status_code == 204:
             print(f"Device '{device.get("name")}' was configured successfully")
-        #else:
-            #print(response.status_code)
+    
     except requests.RequestException as exc:
-        print(f"{device['name']} Connection error ({device['host']}): {exc}")
-        print(f"{device['name']} HTTP {response.status_code}")
+        #print(f"{device['name']} Connection error ({device['host']}): {exc}")
+        #print(f"{device['name']} HTTP {response.status_code}")
         if response.status_code == 401:
             print (f"Error {response.status_code} connecting to {device.get("name")}. Please check username or password")
         elif response.status_code == 400:

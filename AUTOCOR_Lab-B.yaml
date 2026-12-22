@@ -1,0 +1,1115 @@
+annotations:
+  - border_color: '#808080FF'
+    border_radius: 0
+    border_style: ''
+    color: '#D9EEFB'
+    rotation: 0
+    thickness: 1
+    type: rectangle
+    x1: -640.0
+    y1: -240.0
+    x2: 200.0
+    y2: 160.0
+    z_index: 0
+  - border_color: '#808080FF'
+    border_radius: 0
+    border_style: ''
+    color: '#E2F9D1'
+    rotation: 0
+    thickness: 1
+    type: rectangle
+    x1: -640.0
+    y1: -40.0
+    x2: 200.0
+    y2: 160.0
+    z_index: 1
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: VLAN 10
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -520.0
+    y1: -200.0
+    z_index: 2
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: VLAN 20
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -520.0
+    y1: 80.0
+    z_index: 3
+  - border_color: '#808080FF'
+    border_radius: 0
+    border_style: ''
+    color: '#F3E1D6'
+    rotation: 0
+    thickness: 1
+    type: rectangle
+    x1: 40.0
+    y1: -40.0
+    x2: 200.0
+    y2: 160.0
+    z_index: 4
+  - border_color: '#808080FF'
+    border_radius: 0
+    border_style: ''
+    color: '#F6F5EB'
+    rotation: 0
+    thickness: 1
+    type: rectangle
+    x1: 40.0
+    y1: -240.0
+    x2: 200.0
+    y2: 160.0
+    z_index: 5
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: VLAN 30
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 40.0
+    y1: -200.0
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: VLAN 40
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 40.0
+    y1: 80.0
+    z_index: 7
+  - border_color: '#808080FF'
+    border_style: ''
+    color: '#FFFFFFFF'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -200.0
+    y1: -60.0
+    x2: 120.0
+    y2: 100.0
+    z_index: 8
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: OSPF Area 0
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -240.0
+    y1: -40.0
+    z_index: 9
+smart_annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 11481 bytes\n\
+          !\n! Last configuration change at 17:10:31 UTC Tue Dec 22 2026 by miguel\n\
+          !\nversion 17.18\nservice timestamps debug datetime msec\nservice timestamps\
+          \ log datetime msec\n!\nhostname CAT9K-1\n!\n!\nvrf definition Mgmt-vrf\n\
+          \ !\n address-family ipv4\n exit-address-family\n !\n address-family ipv6\n\
+          \ exit-address-family\n!\nno logging console\naaa new-model\n!\n!\naaa authentication\
+          \ login default local\naaa authorization exec default local\n!\n!\naaa session-id\
+          \ common\nswitch 1 provision c9kv-q200-8p\n!\n!\n!\n!\n!\n!\n!\n!\n!\nip\
+          \ domain name automation.com\n!\n!\n!\nlogin on-success log\n!\n!\n!\n!\n\
+          !\n!\n!\n!\ncrypto pki trustpoint TP-self-signed-1920867830\n enrollment\
+          \ selfsigned\n subject-name cn=IOS-Self-Signed-Certificate-1920867830\n\
+          \ revocation-check none\n rsakeypair TP-self-signed-1920867830\n hash sha512\n\
+          !\ncrypto pki trustpoint SLA-TrustPoint\n enrollment pkcs12\n revocation-check\
+          \ crl\n hash sha512\n!\n!\ncrypto pki certificate chain TP-self-signed-1920867830\n\
+          \ certificate self-signed 01\n  30820330 30820218 A0030201 02020101 300D0609\
+          \ 2A864886 F70D0101 0D050030\n  31312F30 2D060355 04030C26 494F532D 53656C66\
+          \ 2D536967 6E65642D 43657274\n  69666963 6174652D 31393230 38363738 3330301E\
+          \ 170D3236 31303132 32333033\n  32375A17 0D333631 30313132 33303332 375A3031\
+          \ 312F302D 06035504 030C2649\n  4F532D53 656C662D 5369676E 65642D43 65727469\
+          \ 66696361 74652D31 39323038\n  36373833 30308201 22300D06 092A8648 86F70D01\
+          \ 01010500 0382010F 00308201\n  0A028201 0100AC16 88C486DF A1415419 9D447BFE\
+          \ ADB20FD4 6FF41A71 33E587B6\n  5F619121 1C7C6C11 5A634142 71C1291C FECBBAB1\
+          \ BA180C62 460C0CF6 787F736F\n  05770F09 B620DE78 3F8C7BCE B5A33908 9162D674\
+          \ 40F307C0 62B139C4 1127E0D6\n  E5E8E0F6 A5E61B47 81A6F497 AECA5541 F299DA6B\
+          \ 4C8BE6BF 26FC5956 FFE26DEC\n  E71C0574 EBF3E536 D6B6DB40 DED4FB10 82F9BCDC\
+          \ D5644EB8 65BEB2E2 8CDA7C8D\n  AB65367A 28797FFC 12549A3C 8379EC78 597D7D25\
+          \ 985EE4F4 1CB653CD 3B5A4A4D\n  154A49C4 54A3FCE8 4B767904 9DCBBF92 F7EB4ED2\
+          \ B149C2EB 46449D59 9AD686DB\n  22D3A235 59224AB3 F1B78A7D F919D138 868450A3\
+          \ E4214DC5 24BE6DD7 5DEA825F\n  0EBCAEB6 CDC90203 010001A3 53305130 1D060355\
+          \ 1D0E0416 0414EC8E 54A04F6E\n  E2B72F9D 864EE843 BAF13DE0 F80F301F 0603551D\
+          \ 23041830 168014EC 8E54A04F\n  6EE2B72F 9D864EE8 43BAF13D E0F80F30 0F060355\
+          \ 1D130101 FF040530 030101FF\n  300D0609 2A864886 F70D0101 0D050003 82010100\
+          \ 055EED74 BB7AE72D A9E4DD71\n  5B88A3BD 090941AE 1146F1DB 8EB79CDC 9F4B2D47\
+          \ 1375B1FB DC1F0F14 AD64A6D6\n  D310419F 84B35170 E41ED704 E91B5A6A E2B25E78\
+          \ 9B3CAC18 A399A9A7 55FA954D\n  7AD085E3 CE263011 C34AF545 0CA7C3E3 4EA7BD37\
+          \ 63BB4D57 07258C6D A18EEE03\n  8C8659D8 8E9DFFC2 677F529F C61B50AB 7A8AE7EA\
+          \ 1C5E0BC2 246A6F9F 3AAA6F93\n  A9B05A10 CA3B163F 8C494B6D 7CD43177 11325DEE\
+          \ F595F548 B747AAD9 431C4EC5\n  C0C59F89 A758C8AC EC18B76B 97A1BE24 8C0CA529\
+          \ 76749AED 629BFAC1 F45158F7\n  4436B0FD 940A3178 A841FACC 4C44FD65 8C4C1213\
+          \ B5FA99F2 4111F8E9 25075C67\n  20C21ED7 F294214F 8E44E138 B687A8B3 CF4D2527\n\
+          \  \tquit\ncrypto pki certificate chain SLA-TrustPoint\n certificate ca\
+          \ 01\n  30820321 30820209 A0030201 02020101 300D0609 2A864886 F70D0101 0B050030\n\
+          \  32310E30 0C060355 040A1305 43697363 6F312030 1E060355 04031317 43697363\n\
+          \  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31 33303533 30313934\n\
+          \  3834375A 170D3338 30353330 31393438 34375A30 32310E30 0C060355 040A1305\n\
+          \  43697363 6F312030 1E060355 04031317 43697363 6F204C69 63656E73 696E6720\n\
+          \  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101 05000382 010F0030\n\
+          \  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6 17222EA1 F1EFF64D\n\
+          \  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A 9CAE6388 8A38E520\n\
+          \  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7 D8F256EE\n\
+          \  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7 104FDC5F EA2956AC\n\
+          \  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3 C0BD23CF 58BD7188\n\
+          \  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F 539BA42B 42C68BB7\n\
+          \  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4 5D5D5FB8 8F27D191\n\
+          \  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B DF5F4368 95135E44\n\
+          \  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F 0101FF04 04030201\n\
+          \  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D 0E041604 1449DC85\n\
+          \  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648 86F70D01 010B0500\n\
+          \  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0 49631C78 240DA905\n\
+          \  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB 9093D3B1 6C9E3D8B\n\
+          \  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646 5575B146 8DFC66A8\n\
+          \  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC 11BA9CD2 55A9232C\n\
+          \  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86 C71E3B49 1765308B\n\
+          \  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229 C37C1E69 39F08678\n\
+          \  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A B623CDBD 230E3AFB\n\
+          \  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE 0275156F 719BB2F0\n\
+          \  D697DF7F 28\n  \tquit\n!\n!\nlicense boot level network-advantage addon\
+          \ dna-advantage\nmemory free low-watermark processor 178783\n!\ndiagnostic\
+          \ bootup level minimal\n!\nspanning-tree mode rapid-pvst\nspanning-tree\
+          \ extend system-id\n!\n!\n!\n!\nusername miguel privilege 15 secret 9 $9$S/h5R3Rr4ESUVE$uLSR26arqPscUhj4MtdmScP0V0NBxogyXJ69sEbVLgE\n\
+          !\nredundancy\n mode sso\ncrypto engine compliance shield disable\n!\n!\n\
+          !\n!\n!\n!\nclass-map match-any system-cpp-police-mac-learning\n description\
+          \ MAC Learning\nclass-map match-any system-cpp-police-mcast-data\n description\
+          \ MCAST Data traffic\nclass-map match-any system-cpp-police-topology-control\n\
+          \ description Topology control - STP\nclass-map match-any system-cpp-police-unknown-uc\n\
+          \ description Unknown UC Packets\nclass-map match-any system-cpp-police-sw-forward\n\
+          \ description Software forwarding\nclass-map match-any system-cpp-police-proto-snoop-v6\n\
+          \ description Protocol snooping v6\nclass-map match-any system-cpp-default\n\
+          \ description Inter FED Traffic\nclass-map match-any system-cpp-police-proto-snoop-v4\n\
+          \ description Protocol snooping v4\nclass-map match-any system-cpp-police-rip-bc\n\
+          \ description RIP Broadcast\nclass-map match-any system-cpp-police-meraki-nt-v6\n\
+          \ description Meraki Next-Tunnel V6\nclass-map match-any system-cpp-police-meraki-nt-v4\n\
+          \ description Meraki Next-Tunnel V4\nclass-map match-any system-cpp-police-svl-ctrl\n\
+          \ description NGSVL IPC Traffic\nclass-map match-any system-cpp-police-mpls-oam\n\
+          \ description MPLS OAM (traceroute, ping etc)\nclass-map match-any system-cpp-police-dhcp-v6\n\
+          \ description DHCP V6\nclass-map match-any system-cpp-police-dhcp-v4\n description\
+          \ DHCP V4\nclass-map match-any system-cpp-police-forus\n description Forus\
+          \ Address resolution and Forus traffic\nclass-map match-any system-cpp-police-icmp-v6\n\
+          \ description ICMP redirect, ICMP_GEN over IPv6\nclass-map match-any system-cpp-police-icmp-v4\n\
+          \ description ICMP redirect, ICMP_GEN over IPv4\nclass-map match-any system-cpp-police-ospf-v6\n\
+          \ description OSPF over IPv6\nclass-map match-any system-cpp-police-svl-bd-reinject\n\
+          \ description NGSVL BD Reinject\nclass-map match-any system-cpp-police-ospf-v4\n\
+          \ description OSPF over IPv4\nclass-map match-any system-cpp-police-arp\n\
+          \ description Address Resolution Protocol\nclass-map match-any system-cpp-police-igrp-v4\n\
+          \ description IGRP and EIGRP over IPv4\nclass-map match-any system-cpp-police-fhrp-v4\n\
+          \ description VRRP, HSRP, GLBP over IPv4\nclass-map match-any system-cpp-police-svl-mcid-reinject\n\
+          \ description NGSVL MCID Reinject\nclass-map match-any system-cpp-police-igrp-v6\n\
+          \ description IGRP and EIGRP over IPv6\nclass-map match-any system-cpp-police-fhrp-v6\n\
+          \ description VRRP, HSRP, GLBP over IPv6\nclass-map match-any system-cpp-police-fragment-v4\n\
+          \ description IPv4 Fragmented Packets\nclass-map match-any system-cpp-police-fragment-v6\n\
+          \ description IPv6 Fragmented Packets\nclass-map match-any system-cpp-police-ldp-v4\n\
+          \ description LDP (MPLS) over IPv4\nclass-map match-any system-cpp-police-ldp-v6\n\
+          \ description LDP (MPLS) over IPv6\nclass-map match-any system-cpp-police-l2-control\n\
+          \ description L2 control\nclass-map match-any system-cpp-police-mdns\n description\
+          \ multicast DNS\nclass-map match-any system-cpp-police-lacp\n description\
+          \ LACP control traffic for ether channel\nclass-map match-any system-cpp-police-bgp-v4\n\
+          \ description BGP sessions over IPv4\nclass-map match-any system-cpp-police-bgp-v6\n\
+          \ description BGP sessions over IPv6\nclass-map match-any system-cpp-police-rip-v6\n\
+          \ description RIP over IPv6\nclass-map match-any system-cpp-police-alt-sw-forward\n\
+          \ description Alternate Software forwarding\nclass-map match-any system-cpp-police-rip-v4\n\
+          \ description RIP over IPv4\nclass-map match-any system-cpp-police-mtu-ttl-fail\n\
+          \ description MTU/TTL 0/TTL 1 failures\nclass-map match-any system-cpp-police-isis\n\
+          \ description IS-IS protocol\nclass-map match-any system-cpp-police-bfd-v4\n\
+          \ description BFD and BFD Echo over IPv4\nclass-map match-any system-cpp-police-udp-v4\n\
+          \ description UDP V4\nclass-map match-any system-cpp-police-mcast-rpf-fail\n\
+          \ description MCAST Data RPF fail\nclass-map match-any system-cpp-police-bfd-v6\n\
+          \ description BFD and BFD Echo over IPv6\nclass-map match-any system-cpp-police-udp-v6\n\
+          \ description UDP V6\nclass-map match-any non-client-nrt-class\nclass-map\
+          \ match-any system-cpp-police-tcp-v6\n description TCP V6\nclass-map match-any\
+          \ system-cpp-police-tcp-v4\n description TCP V4\nclass-map match-any system-cpp-default-v6\n\
+          \ description Inter FED Traffic\nclass-map match-any system-cpp-default-v4\n\
+          \ description Inter FED Traffic\nclass-map match-any system-cpp-police-dhcp-snooping\n\
+          \ description DHCP snooping\nclass-map match-any system-cpp-police-svl-ipc\n\
+          \ description NGSVL IPC Traffic\nclass-map match-any system-cpp-police-mcast-ctrl-v4\n\
+          \ description MCAST control packets over IPv4\nclass-map match-any system-cpp-police-system-critical\n\
+          \ description System Critical and Gold Pkt\nclass-map match-any system-cpp-police-mcast-register-v4\n\
+          \ description MCAST v4 Register traffic\nclass-map match-any system-cpp-police-lisp-ctrl\n\
+          \ description LISP Control Packets\nclass-map match-any system-cpp-police-mcast-ctrl-v6\n\
+          \ description MCAST control packets over IPv6\nclass-map match-any system-cpp-police-mcast-register-v6\n\
+          \ description MCAST v6 Register traffic\n!\npolicy-map system-cpp-policy\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface GigabitEthernet0/0\n vrf forwarding\
+          \ Mgmt-vrf\n ip address dhcp\n negotiation auto\n!\ninterface GigabitEthernet1/0/1\n\
+          !\ninterface GigabitEthernet1/0/2\n!\ninterface GigabitEthernet1/0/3\n!\n\
+          interface GigabitEthernet1/0/4\n!\ninterface GigabitEthernet1/0/5\n!\ninterface\
+          \ GigabitEthernet1/0/6\n!\ninterface GigabitEthernet1/0/7\n!\ninterface\
+          \ GigabitEthernet1/0/8\n!\ninterface GigabitEthernet1/0/9\n!\ninterface\
+          \ GigabitEthernet1/0/10\n no switchport\n ip address 192.168.0.100 255.255.255.0\n\
+          !\ninterface GigabitEthernet1/0/11\n!\ninterface GigabitEthernet1/0/12\n\
+          !\ninterface GigabitEthernet1/0/13\n!\ninterface GigabitEthernet1/0/14\n\
+          !\ninterface GigabitEthernet1/0/15\n!\ninterface GigabitEthernet1/0/16\n\
+          !\ninterface GigabitEthernet1/0/17\n!\ninterface GigabitEthernet1/0/18\n\
+          !\ninterface GigabitEthernet1/0/19\n!\ninterface GigabitEthernet1/0/20\n\
+          !\ninterface GigabitEthernet1/0/21\n!\ninterface GigabitEthernet1/0/22\n\
+          !\ninterface GigabitEthernet1/0/23\n!\ninterface GigabitEthernet1/0/24\n\
+          !\ninterface Vlan1\n no ip address\n shutdown\n!\nip forward-protocol nd\n\
+          ip tcp mss 1280\nip tcp window-size 212000\nip http server\nip http authentication\
+          \ local\nip http secure-server\nip ssh bulk-mode 131072\n!\n!\n!\n!\n!\n\
+          !\ncontrol-plane\n service-policy input system-cpp-policy\n!\n!\n!\nline\
+          \ con 0\n exec-timeout 0 0\n logging synchronous\n stopbits 1\nline vty\
+          \ 0 4\n exec-timeout 0 0\n transport input ssh\nline vty 5 15\n transport\
+          \ input ssh\n!\n!\n!\n!\n!\n!\n!\nnetconf-yang\nrestconf\nend"
+    cpu_limit: null
+    cpus: 4
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: SWA
+    node_definition: cat9000v-q200
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: 12288
+    tags: []
+    x: -320
+    y: -80
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet1/0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet1/0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet1/0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: GigabitEthernet1/0/4
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i6
+        label: GigabitEthernet1/0/5
+        mac_address: null
+        type: physical
+        slot: 5
+      - id: i7
+        label: GigabitEthernet1/0/6
+        mac_address: null
+        type: physical
+        slot: 6
+      - id: i8
+        label: GigabitEthernet1/0/7
+        mac_address: null
+        type: physical
+        slot: 7
+      - id: i9
+        label: GigabitEthernet1/0/8
+        mac_address: null
+        type: physical
+        slot: 8
+      - id: i10
+        label: GigabitEthernet1/0/9
+        mac_address: null
+        type: physical
+        slot: 9
+      - id: i11
+        label: GigabitEthernet1/0/10
+        mac_address: null
+        type: physical
+        slot: 10
+      - id: i12
+        label: GigabitEthernet1/0/11
+        mac_address: null
+        type: physical
+        slot: 11
+      - id: i13
+        label: GigabitEthernet1/0/12
+        mac_address: null
+        type: physical
+        slot: 12
+      - id: i14
+        label: GigabitEthernet1/0/13
+        mac_address: null
+        type: physical
+        slot: 13
+      - id: i15
+        label: GigabitEthernet1/0/14
+        mac_address: null
+        type: physical
+        slot: 14
+      - id: i16
+        label: GigabitEthernet1/0/15
+        mac_address: null
+        type: physical
+        slot: 15
+      - id: i17
+        label: GigabitEthernet1/0/16
+        mac_address: null
+        type: physical
+        slot: 16
+      - id: i18
+        label: GigabitEthernet1/0/17
+        mac_address: null
+        type: physical
+        slot: 17
+      - id: i19
+        label: GigabitEthernet1/0/18
+        mac_address: null
+        type: physical
+        slot: 18
+      - id: i20
+        label: GigabitEthernet1/0/19
+        mac_address: null
+        type: physical
+        slot: 19
+      - id: i21
+        label: GigabitEthernet1/0/20
+        mac_address: null
+        type: physical
+        slot: 20
+      - id: i22
+        label: GigabitEthernet1/0/21
+        mac_address: null
+        type: physical
+        slot: 21
+      - id: i23
+        label: GigabitEthernet1/0/22
+        mac_address: null
+        type: physical
+        slot: 22
+      - id: i24
+        label: GigabitEthernet1/0/23
+        mac_address: null
+        type: physical
+        slot: 23
+      - id: i25
+        label: GigabitEthernet1/0/24
+        mac_address: null
+        type: physical
+        slot: 24
+  - boot_disk_size: null
+    configuration:
+      - name: iosxe_config.txt
+        content: "Building configuration...\n\nCurrent configuration : 11427 bytes\n\
+          !\n! Last configuration change at 17:10:42 UTC Tue Dec 22 2026\n!\nversion\
+          \ 17.18\nservice timestamps debug datetime msec\nservice timestamps log\
+          \ datetime msec\n!\nhostname CAT9K-2\n!\n!\nvrf definition Mgmt-vrf\n !\n\
+          \ address-family ipv4\n exit-address-family\n !\n address-family ipv6\n\
+          \ exit-address-family\n!\nno logging console\nno aaa new-model\nswitch 1\
+          \ provision c9kv-q200-8p\n!\n!\n!\n!\n!\n!\n!\n!\n!\nip domain name automation.com\n\
+          !\n!\n!\nlogin on-success log\n!\n!\n!\n!\n!\n!\n!\n!\ncrypto pki trustpoint\
+          \ TP-self-signed-1920867830\n enrollment selfsigned\n subject-name cn=IOS-Self-Signed-Certificate-1920867830\n\
+          \ revocation-check none\n rsakeypair TP-self-signed-1920867830\n hash sha512\n\
+          !\ncrypto pki trustpoint SLA-TrustPoint\n enrollment pkcs12\n revocation-check\
+          \ crl\n hash sha512\n!\n!\ncrypto pki certificate chain TP-self-signed-1920867830\n\
+          \ certificate self-signed 01\n  30820330 30820218 A0030201 02020101 300D0609\
+          \ 2A864886 F70D0101 0D050030\n  31312F30 2D060355 04030C26 494F532D 53656C66\
+          \ 2D536967 6E65642D 43657274\n  69666963 6174652D 31393230 38363738 3330301E\
+          \ 170D3236 31303132 32333033\n  33325A17 0D333631 30313132 33303333 325A3031\
+          \ 312F302D 06035504 030C2649\n  4F532D53 656C662D 5369676E 65642D43 65727469\
+          \ 66696361 74652D31 39323038\n  36373833 30308201 22300D06 092A8648 86F70D01\
+          \ 01010500 0382010F 00308201\n  0A028201 0100E619 D9967372 03B1D94E D5F24B76\
+          \ 41272C72 43282EF0 A9A70D1C\n  8045E0EA AA32A948 C0E42C1B 51F1C07A 32D0E60A\
+          \ 701990A7 76998239 EB5F9B55\n  56D1B2D7 EE256E9F 2034443A DA9FA95F 75FE0876\
+          \ 1ACAAFD0 C0AECE22 65F0B0F7\n  0DEAE9B2 AA14ED3B 959E6EC2 84903081 B94BC40B\
+          \ D32AB902 74B5C432 4FCDC5EE\n  E1D67FE5 8CEDB4B4 2334923C 3B2C4AE6 809FA959\
+          \ D79BCFC9 A8D47C73 6C4466E0\n  51769FED 4F25C3E7 52CC0DAB 9F93E63B 9764077C\
+          \ B8E3D47A E848FC3F 93149A0A\n  EE31912F 221B3FA7 4F71BB09 CDF3CB31 3336BFEB\
+          \ C3F0AB79 D531DCA8 8F002FFC\n  F22A4C17 BA38F3A8 7AF5F162 025FE81E 7F85BEB8\
+          \ 8FD09627 4E96DD0C 2C8E1AE0\n  867851B1 E4610203 010001A3 53305130 1D060355\
+          \ 1D0E0416 041459F7 29A1F83E\n  7A142F7D 2B800B9E 1AC3E999 B594301F 0603551D\
+          \ 23041830 16801459 F729A1F8\n  3E7A142F 7D2B800B 9E1AC3E9 99B59430 0F060355\
+          \ 1D130101 FF040530 030101FF\n  300D0609 2A864886 F70D0101 0D050003 82010100\
+          \ 191796C1 27649D45 3A2EC689\n  5D5C5130 4C9816A8 B476E63E CC046DA7 93AAB335\
+          \ 841190B2 028A37E8 741D89CC\n  D7C8072B 7C45B03C 7331C326 D0124444 2982ACAF\
+          \ 141EDDFC 779FAB63 2B7CC181\n  8BCE949B DE889657 2097E7E2 1CE14328 17788ACC\
+          \ CCD08097 C44ED6C1 2B3F2EB9\n  3A2BF96B E28417EF 687F64AB DB52F26C 9B53D253\
+          \ 8AEA3E5A B7652D4E AA1D6603\n  125A0570 7A195476 2DAB78C3 34678FDD A149528C\
+          \ FC5F5F86 0704422F D983E13D\n  342536C1 6BC77DD0 E6DF475E E8F2FF8A 4705686D\
+          \ 7AA4C6B0 AC8C31A0 04A1D6D0\n  A41228B8 C623F084 79BFC399 6A086E79 847E5058\
+          \ 37B094B8 1615AAFE A6D6D915\n  37DB1B82 895C5F49 55462671 4D89D140 AE45F8B6\n\
+          \  \tquit\ncrypto pki certificate chain SLA-TrustPoint\n certificate ca\
+          \ 01\n  30820321 30820209 A0030201 02020101 300D0609 2A864886 F70D0101 0B050030\n\
+          \  32310E30 0C060355 040A1305 43697363 6F312030 1E060355 04031317 43697363\n\
+          \  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31 33303533 30313934\n\
+          \  3834375A 170D3338 30353330 31393438 34375A30 32310E30 0C060355 040A1305\n\
+          \  43697363 6F312030 1E060355 04031317 43697363 6F204C69 63656E73 696E6720\n\
+          \  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101 05000382 010F0030\n\
+          \  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6 17222EA1 F1EFF64D\n\
+          \  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A 9CAE6388 8A38E520\n\
+          \  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7 D8F256EE\n\
+          \  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7 104FDC5F EA2956AC\n\
+          \  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3 C0BD23CF 58BD7188\n\
+          \  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F 539BA42B 42C68BB7\n\
+          \  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4 5D5D5FB8 8F27D191\n\
+          \  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B DF5F4368 95135E44\n\
+          \  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F 0101FF04 04030201\n\
+          \  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D 0E041604 1449DC85\n\
+          \  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648 86F70D01 010B0500\n\
+          \  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0 49631C78 240DA905\n\
+          \  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB 9093D3B1 6C9E3D8B\n\
+          \  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646 5575B146 8DFC66A8\n\
+          \  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC 11BA9CD2 55A9232C\n\
+          \  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86 C71E3B49 1765308B\n\
+          \  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229 C37C1E69 39F08678\n\
+          \  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A B623CDBD 230E3AFB\n\
+          \  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE 0275156F 719BB2F0\n\
+          \  D697DF7F 28\n  \tquit\n!\n!\nlicense boot level network-advantage addon\
+          \ dna-advantage\nmemory free low-watermark processor 178783\n!\ndiagnostic\
+          \ bootup level minimal\n!\nspanning-tree mode rapid-pvst\nspanning-tree\
+          \ extend system-id\n!\n!\n!\nusername miguel privilege 15 secret 9 $9$L5c9a7f.k/Fpn.$oYocGzNMkjngOyQ3PsF9WzIroWWjmju1G2LNVJvdvs2\n\
+          !\nredundancy\n mode sso\ncrypto engine compliance shield disable\n!\n!\n\
+          !\n!\n!\n!\nclass-map match-any system-cpp-police-mac-learning\n description\
+          \ MAC Learning\nclass-map match-any system-cpp-police-mcast-data\n description\
+          \ MCAST Data traffic\nclass-map match-any system-cpp-police-topology-control\n\
+          \ description Topology control - STP\nclass-map match-any system-cpp-police-unknown-uc\n\
+          \ description Unknown UC Packets\nclass-map match-any system-cpp-police-sw-forward\n\
+          \ description Software forwarding\nclass-map match-any system-cpp-police-proto-snoop-v6\n\
+          \ description Protocol snooping v6\nclass-map match-any system-cpp-default\n\
+          \ description Inter FED Traffic\nclass-map match-any system-cpp-police-proto-snoop-v4\n\
+          \ description Protocol snooping v4\nclass-map match-any system-cpp-police-rip-bc\n\
+          \ description RIP Broadcast\nclass-map match-any system-cpp-police-meraki-nt-v6\n\
+          \ description Meraki Next-Tunnel V6\nclass-map match-any system-cpp-police-meraki-nt-v4\n\
+          \ description Meraki Next-Tunnel V4\nclass-map match-any system-cpp-police-svl-ctrl\n\
+          \ description NGSVL IPC Traffic\nclass-map match-any system-cpp-police-mpls-oam\n\
+          \ description MPLS OAM (traceroute, ping etc)\nclass-map match-any system-cpp-police-dhcp-v6\n\
+          \ description DHCP V6\nclass-map match-any system-cpp-police-dhcp-v4\n description\
+          \ DHCP V4\nclass-map match-any system-cpp-police-forus\n description Forus\
+          \ Address resolution and Forus traffic\nclass-map match-any system-cpp-police-icmp-v6\n\
+          \ description ICMP redirect, ICMP_GEN over IPv6\nclass-map match-any system-cpp-police-icmp-v4\n\
+          \ description ICMP redirect, ICMP_GEN over IPv4\nclass-map match-any system-cpp-police-ospf-v6\n\
+          \ description OSPF over IPv6\nclass-map match-any system-cpp-police-svl-bd-reinject\n\
+          \ description NGSVL BD Reinject\nclass-map match-any system-cpp-police-ospf-v4\n\
+          \ description OSPF over IPv4\nclass-map match-any system-cpp-police-arp\n\
+          \ description Address Resolution Protocol\nclass-map match-any system-cpp-police-igrp-v4\n\
+          \ description IGRP and EIGRP over IPv4\nclass-map match-any system-cpp-police-fhrp-v4\n\
+          \ description VRRP, HSRP, GLBP over IPv4\nclass-map match-any system-cpp-police-svl-mcid-reinject\n\
+          \ description NGSVL MCID Reinject\nclass-map match-any system-cpp-police-igrp-v6\n\
+          \ description IGRP and EIGRP over IPv6\nclass-map match-any system-cpp-police-fhrp-v6\n\
+          \ description VRRP, HSRP, GLBP over IPv6\nclass-map match-any system-cpp-police-fragment-v4\n\
+          \ description IPv4 Fragmented Packets\nclass-map match-any system-cpp-police-fragment-v6\n\
+          \ description IPv6 Fragmented Packets\nclass-map match-any system-cpp-police-ldp-v4\n\
+          \ description LDP (MPLS) over IPv4\nclass-map match-any system-cpp-police-ldp-v6\n\
+          \ description LDP (MPLS) over IPv6\nclass-map match-any system-cpp-police-l2-control\n\
+          \ description L2 control\nclass-map match-any system-cpp-police-mdns\n description\
+          \ multicast DNS\nclass-map match-any system-cpp-police-lacp\n description\
+          \ LACP control traffic for ether channel\nclass-map match-any system-cpp-police-bgp-v4\n\
+          \ description BGP sessions over IPv4\nclass-map match-any system-cpp-police-bgp-v6\n\
+          \ description BGP sessions over IPv6\nclass-map match-any system-cpp-police-rip-v6\n\
+          \ description RIP over IPv6\nclass-map match-any system-cpp-police-alt-sw-forward\n\
+          \ description Alternate Software forwarding\nclass-map match-any system-cpp-police-rip-v4\n\
+          \ description RIP over IPv4\nclass-map match-any system-cpp-police-mtu-ttl-fail\n\
+          \ description MTU/TTL 0/TTL 1 failures\nclass-map match-any system-cpp-police-isis\n\
+          \ description IS-IS protocol\nclass-map match-any system-cpp-police-bfd-v4\n\
+          \ description BFD and BFD Echo over IPv4\nclass-map match-any system-cpp-police-udp-v4\n\
+          \ description UDP V4\nclass-map match-any system-cpp-police-mcast-rpf-fail\n\
+          \ description MCAST Data RPF fail\nclass-map match-any system-cpp-police-bfd-v6\n\
+          \ description BFD and BFD Echo over IPv6\nclass-map match-any system-cpp-police-udp-v6\n\
+          \ description UDP V6\nclass-map match-any non-client-nrt-class\nclass-map\
+          \ match-any system-cpp-police-tcp-v6\n description TCP V6\nclass-map match-any\
+          \ system-cpp-police-tcp-v4\n description TCP V4\nclass-map match-any system-cpp-default-v6\n\
+          \ description Inter FED Traffic\nclass-map match-any system-cpp-default-v4\n\
+          \ description Inter FED Traffic\nclass-map match-any system-cpp-police-dhcp-snooping\n\
+          \ description DHCP snooping\nclass-map match-any system-cpp-police-svl-ipc\n\
+          \ description NGSVL IPC Traffic\nclass-map match-any system-cpp-police-mcast-ctrl-v4\n\
+          \ description MCAST control packets over IPv4\nclass-map match-any system-cpp-police-system-critical\n\
+          \ description System Critical and Gold Pkt\nclass-map match-any system-cpp-police-mcast-register-v4\n\
+          \ description MCAST v4 Register traffic\nclass-map match-any system-cpp-police-lisp-ctrl\n\
+          \ description LISP Control Packets\nclass-map match-any system-cpp-police-mcast-ctrl-v6\n\
+          \ description MCAST control packets over IPv6\nclass-map match-any system-cpp-police-mcast-register-v6\n\
+          \ description MCAST v6 Register traffic\n!\npolicy-map system-cpp-policy\n\
+          !\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\n!\ninterface GigabitEthernet0/0\n vrf forwarding\
+          \ Mgmt-vrf\n ip address dhcp\n negotiation auto\n!\ninterface GigabitEthernet1/0/1\n\
+          !\ninterface GigabitEthernet1/0/2\n!\ninterface GigabitEthernet1/0/3\n!\n\
+          interface GigabitEthernet1/0/4\n!\ninterface GigabitEthernet1/0/5\n!\ninterface\
+          \ GigabitEthernet1/0/6\n!\ninterface GigabitEthernet1/0/7\n!\ninterface\
+          \ GigabitEthernet1/0/8\n!\ninterface GigabitEthernet1/0/9\n!\ninterface\
+          \ GigabitEthernet1/0/10\n no switchport\n ip address 192.168.0.101 255.255.255.0\n\
+          !\ninterface GigabitEthernet1/0/11\n!\ninterface GigabitEthernet1/0/12\n\
+          !\ninterface GigabitEthernet1/0/13\n!\ninterface GigabitEthernet1/0/14\n\
+          !\ninterface GigabitEthernet1/0/15\n!\ninterface GigabitEthernet1/0/16\n\
+          !\ninterface GigabitEthernet1/0/17\n!\ninterface GigabitEthernet1/0/18\n\
+          !\ninterface GigabitEthernet1/0/19\n!\ninterface GigabitEthernet1/0/20\n\
+          !\ninterface GigabitEthernet1/0/21\n!\ninterface GigabitEthernet1/0/22\n\
+          !\ninterface GigabitEthernet1/0/23\n!\ninterface GigabitEthernet1/0/24\n\
+          !\ninterface Vlan1\n no ip address\n shutdown\n!\nip forward-protocol nd\n\
+          ip tcp mss 1280\nip tcp window-size 212000\nip http server\nip http authentication\
+          \ local\nip http secure-server\nip ssh bulk-mode 131072\n!\n!\n!\n!\ncontrol-plane\n\
+          \ service-policy input system-cpp-policy\n!\n!\n!\nline con 0\n exec-timeout\
+          \ 0 0\n logging synchronous\n stopbits 1\nline vty 0 4\n exec-timeout 0\
+          \ 0\n login local\n transport input ssh\nline vty 5 14\n login local\n transport\
+          \ input ssh\nline vty 15\n login\n transport input ssh\n!\n!\n!\n!\n!\n\
+          !\n!\nnetconf-yang\nrestconf\nend"
+    cpu_limit: null
+    cpus: 4
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: SWB
+    node_definition: cat9000v-q200
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: 12288
+    tags: []
+    x: -80
+    y: -80
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet1/0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet1/0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet1/0/3
+        mac_address: null
+        type: physical
+        slot: 3
+      - id: i5
+        label: GigabitEthernet1/0/4
+        mac_address: null
+        type: physical
+        slot: 4
+      - id: i6
+        label: GigabitEthernet1/0/5
+        mac_address: null
+        type: physical
+        slot: 5
+      - id: i7
+        label: GigabitEthernet1/0/6
+        mac_address: null
+        type: physical
+        slot: 6
+      - id: i8
+        label: GigabitEthernet1/0/7
+        mac_address: null
+        type: physical
+        slot: 7
+      - id: i9
+        label: GigabitEthernet1/0/8
+        mac_address: null
+        type: physical
+        slot: 8
+      - id: i10
+        label: GigabitEthernet1/0/9
+        mac_address: null
+        type: physical
+        slot: 9
+      - id: i11
+        label: GigabitEthernet1/0/10
+        mac_address: null
+        type: physical
+        slot: 10
+      - id: i12
+        label: GigabitEthernet1/0/11
+        mac_address: null
+        type: physical
+        slot: 11
+      - id: i13
+        label: GigabitEthernet1/0/12
+        mac_address: null
+        type: physical
+        slot: 12
+      - id: i14
+        label: GigabitEthernet1/0/13
+        mac_address: null
+        type: physical
+        slot: 13
+      - id: i15
+        label: GigabitEthernet1/0/14
+        mac_address: null
+        type: physical
+        slot: 14
+      - id: i16
+        label: GigabitEthernet1/0/15
+        mac_address: null
+        type: physical
+        slot: 15
+      - id: i17
+        label: GigabitEthernet1/0/16
+        mac_address: null
+        type: physical
+        slot: 16
+      - id: i18
+        label: GigabitEthernet1/0/17
+        mac_address: null
+        type: physical
+        slot: 17
+      - id: i19
+        label: GigabitEthernet1/0/18
+        mac_address: null
+        type: physical
+        slot: 18
+      - id: i20
+        label: GigabitEthernet1/0/19
+        mac_address: null
+        type: physical
+        slot: 19
+      - id: i21
+        label: GigabitEthernet1/0/20
+        mac_address: null
+        type: physical
+        slot: 20
+      - id: i22
+        label: GigabitEthernet1/0/21
+        mac_address: null
+        type: physical
+        slot: 21
+      - id: i23
+        label: GigabitEthernet1/0/22
+        mac_address: null
+        type: physical
+        slot: 22
+      - id: i24
+        label: GigabitEthernet1/0/23
+        mac_address: null
+        type: physical
+        slot: 23
+      - id: i25
+        label: GigabitEthernet1/0/24
+        mac_address: null
+        type: physical
+        slot: 24
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: PC-A2
+    node_definition: alpine
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -600
+    y: -120
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: PC-A1
+    node_definition: alpine
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -600
+    y: -200
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: PC-A3
+    node_definition: alpine
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -600
+    y: 0
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: PC-A4
+    node_definition: alpine
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -600
+    y: 80
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n6
+    image_definition: null
+    label: PC-B1
+    node_definition: alpine
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 200
+    y: -200
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n7
+    image_definition: null
+    label: PC-B2
+    node_definition: alpine
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 200
+    y: -120
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n8
+    image_definition: null
+    label: PC-B3
+    node_definition: alpine
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 200
+    y: 0
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n9
+    image_definition: null
+    label: PC-B4
+    node_definition: alpine
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: 200
+    y: 80
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration:
+      - name: default
+        content: System Bridge
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n10
+    image_definition: null
+    label: ext-conn-0
+    node_definition: external_connector
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -200
+    y: -520
+    interfaces:
+      - id: i0
+        label: port
+        mac_address: null
+        type: physical
+        slot: 0
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: true
+    id: n11
+    image_definition: null
+    label: iosvl2-0
+    node_definition: iosvl2
+    parameters: {}
+    priority: null
+    pyats:
+      username: null
+      password: null
+      enable_password: null
+    ram: null
+    tags: []
+    x: -200
+    y: -400
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        type: physical
+        slot: 0
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        type: physical
+        slot: 1
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        type: physical
+        slot: 2
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        type: physical
+        slot: 3
+links:
+  - id: l0
+    n1: n0
+    n2: n3
+    i1: i2
+    i2: i0
+    conditioning: {}
+    label: cat9000v-q200-0-GigabitEthernet1/0/1<->alpine-1-eth0
+  - id: l1
+    n1: n2
+    n2: n0
+    i1: i0
+    i2: i3
+    conditioning: {}
+    label: alpine-0-eth0<->cat9000v-q200-0-GigabitEthernet1/0/2
+  - id: l2
+    n1: n4
+    n2: n0
+    i1: i0
+    i2: i4
+    conditioning: {}
+    label: alpine-2-eth0<->cat9000v-q200-0-GigabitEthernet1/0/3
+  - id: l3
+    n1: n5
+    n2: n0
+    i1: i0
+    i2: i5
+    conditioning: {}
+    label: alpine-3-eth0<->cat9000v-q200-0-GigabitEthernet1/0/4
+  - id: l4
+    n1: n1
+    n2: n6
+    i1: i2
+    i2: i0
+    conditioning: {}
+    label: cat9000v-q200-1-GigabitEthernet1/0/1<->alpine-4-eth0
+  - id: l5
+    n1: n1
+    n2: n7
+    i1: i3
+    i2: i0
+    conditioning: {}
+    label: cat9000v-q200-1-GigabitEthernet1/0/2<->alpine-5-eth0
+  - id: l6
+    n1: n1
+    n2: n8
+    i1: i4
+    i2: i0
+    conditioning: {}
+    label: cat9000v-q200-1-GigabitEthernet1/0/3<->alpine-6-eth0
+  - id: l7
+    n1: n1
+    n2: n9
+    i1: i5
+    i2: i0
+    conditioning: {}
+    label: cat9000v-q200-1-GigabitEthernet1/0/4<->alpine-7-eth0
+  - id: l8
+    n1: n10
+    n2: n11
+    i1: i0
+    i2: i1
+    conditioning: {}
+    label: ext-conn-0-port<->iosvl2-0-GigabitEthernet0/0
+  - id: l9
+    n1: n11
+    n2: n0
+    i1: i2
+    i2: i11
+    conditioning: {}
+    label: iosvl2-0-GigabitEthernet0/1<->cat9000v-q200-0-GigabitEthernet1/0/10
+  - id: l10
+    n1: n1
+    n2: n11
+    i1: i11
+    i2: i3
+    conditioning: {}
+    label: cat9000v-q200-1-GigabitEthernet1/0/10<->iosvl2-0-GigabitEthernet0/2
+  - id: l11
+    n1: n0
+    n2: n1
+    i1: i25
+    i2: i25
+    conditioning: {}
+    label: SWA-GigabitEthernet1/0/24<->SWB-GigabitEthernet1/0/24
+lab:
+  description: ''
+  notes: ''
+  title: AUTOCOR Lab-B
+  node_staging:
+    enabled: false
+    start_remaining: true
+    abort_on_failure: false
+  version: 0.3.1

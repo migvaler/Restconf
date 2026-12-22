@@ -1,9 +1,12 @@
+import os
+from dotenv import load_dotenv
 import json
 import requests
 import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
-username = "miguel"
-password = "cisco"
+load_dotenv()
+username = os.getenv("RESTCONF_USERNAME")
+password = os.getenv("RETSCONF_PASSWORD")
 headers = {
     "Content-Type": "application/yang-data+json",
     "Accept": "application/yang-data+json"

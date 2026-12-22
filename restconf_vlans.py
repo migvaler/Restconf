@@ -6,7 +6,7 @@ import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 load_dotenv()
 username = os.getenv("RESTCONF_USERNAME")
-password = os.getenv("RETSCONF_PASSWORD")
+password = os.getenv("RESTCONF_PASSWORD")
 headers = {
     "Content-Type": "application/yang-data+json",
     "Accept": "application/yang-data+json"
